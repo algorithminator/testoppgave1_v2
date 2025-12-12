@@ -25,5 +25,13 @@ public class TestAssignment extends BaseAssignment
     @Test()
     public void task01() {
         // Code that tests the assignment goes here
+        testClass("assignment.Hello", () -> {
+            var printOut = "Hello World!";
+            var hello = classCreateInstance();
+
+            classInstanceInvokeMethod(hello, "printhei");
+
+            assertStandardOutputEquals(printOut);
+        });
     }
 }
